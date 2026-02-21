@@ -1,5 +1,10 @@
 @import '../../assets/styles/global.css';
-@import '../../assets/styles/sveltekit.css';
+
+.machine {
+	width: 120%;
+	bottom: -20px;
+	right: 190px;
+}
 
 .screenshot {
 	width: 200px;
