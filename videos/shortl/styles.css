@@ -1,17 +1,18 @@
 @import '../../assets/styles/global.css';
 
-.machine {
-	width: 120%;
-	bottom: -20px;
-	right: 190px;
-}
-
-.screenshot {
-	width: 200px;
-	right: 20px;
-	bottom: 20px;
-}
-
 .gradient {
 	background-image: linear-gradient(160deg, rgb(3, 36, 12), rgba(99, 161, 18, 0.7));
+}
+
+.machine {
+	width: 130%;
+	bottom: -60px;
+	right: 150px;
+}
+
+.analytics {
+	position: absolute;
+	width: 260px;
+	top: 240px;
+	right: 70px;
 }
