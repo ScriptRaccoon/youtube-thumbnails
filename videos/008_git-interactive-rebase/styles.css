@@ -1,0 +1,72 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+@font-face {
+	font-family: 'Open Sans';
+	src: url(../../assets/fonts/OpenSans-VariableFont_wdth\,wght.woff2) format('woff2');
+	font-weight: 200 1000;
+	font-style: normal;
+}
+
+body {
+	background-color: #444;
+	color: white;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.thumbnail {
+	background-color: black;
+	margin: 20px;
+	position: relative;
+	overflow: hidden;
+
+	> * {
+		position: absolute;
+	}
+}
+
+.code {
+	width: 100%;
+}
+
+.gradient {
+	inset: 0;
+}
+
+.text {
+	padding: 24px 30px;
+}
+
+.title {
+	color: white;
+	font-weight: 600;
+	text-shadow: 0 0 20px #000c;
+	font-size: 6rem;
+}
+
+.subtitle {
+	color: #c4c9d3;
+	font-weight: 500;
+	text-shadow: 0 0 15px #000b;
+	font-size: 4rem;
+}
+
+.gradient {
+	background-image: linear-gradient(160deg, rgb(13, 10, 55), rgba(93, 30, 129, 0.7));
+}
+
+.git {
+	width: 800px;
+	top: -20px;
+	left: 40px;
+	clip-path: polygon(0% 0%, 50% 0%, 50% 100%, 0% 100%);
+}
+
+.vscode {
+	width: 270px;
+	left: 500px;
+	top: 240px;
+}
